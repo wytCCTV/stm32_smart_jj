@@ -1,0 +1,57 @@
+*************************** START ****************************
+START TIME: 202601201928
+CONNECT BAUD: 115200
+set state: ESP_DL_SYNC
+serial port opened
+-----------
+baud:115200
+root baud:115200
+-------------
+===============BAUD : 115200===============CALL DEVICE SYNC
+connecting...
+0x3ff00050: 6f8b0000
+0x3ff00054: 0200f087
+0x3ff00058: 6700b000
+0x3ff0005c: 00a4cf12
+check_err_0: 0bcheck_err_1: 00check_err_2: 00check_err_3: 02check_err_4: 0b====================
+EFUSE NORMAL MODE
+====================
+=========================
+CRC IN MODE 1: 
+crc_calc_res: 103
+target crc val: 103
+=========================
+=========================
+CRC IN MODE 1:
+crc_calc_res: 139
+target crc val: 139
+=========================
+==================
+EFUSE LOG:
+======================
+    EFUSE LOG:
+    ---------------
+    REG0:6F8B0000
+    REG1:0200F087
+    REG2:6700b000
+    REG3:00A4CF12
+    ----------------
+    ====================
+                                   EFUSE NORMAL MODE
+                                   ====================
+EFUSE CHECK PASS...48bit mac
+-----------------------
+ a4 cf 12 f0 87 6fCUSTOM_ID: 06 70 00 00 00 08 B0 00 
+MAC AP : A6-CF-12-F0-87-6F
+MAC STA: A4-CF-12-F0-87-6F
+get mac res: 1
+get flash id : 0x00144068
+manufacturer_id: 0x68
+device_id: 0x4014
+
+Leaving...
+com closed
+Use time: 3 s
+Download result: PASS
+*************************** END ****************************
+

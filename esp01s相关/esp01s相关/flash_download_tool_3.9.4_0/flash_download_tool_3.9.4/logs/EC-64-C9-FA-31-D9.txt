@@ -1,0 +1,399 @@
+*************************** START ****************************
+START TIME: 202501112158
+CONNECT BAUD: 115200
+set state: ESP_DL_SYNC
+serial port opened
+-----------
+baud:115200
+root baud:115200
+-------------
+===============BAUD : 115200===============CALL DEVICE SYNC
+connecting...
+0x3ff00050: d9990000
+0x3ff00054: 0200fa31
+0x3ff00058: f600b000
+0x3ff0005c: 00ec64c9
+check_err_0: 0bcheck_err_1: 00check_err_2: 00check_err_3: 02check_err_4: 0b====================
+EFUSE NORMAL MODE
+====================
+=========================
+CRC IN MODE 1: 
+crc_calc_res: 246
+target crc val: 246
+=========================
+=========================
+CRC IN MODE 1:
+crc_calc_res: 153
+target crc val: 153
+=========================
+==================
+EFUSE LOG:
+======================
+    EFUSE LOG:
+    ---------------
+    REG0:D9990000
+    REG1:0200FA31
+    REG2:f600b000
+    REG3:00EC64C9
+    ----------------
+    ====================
+                                   EFUSE NORMAL MODE
+                                   ====================
+EFUSE CHECK PASS...48bit mac
+-----------------------
+ ec 64 c9 fa 31 d9CUSTOM_ID: 0F 60 00 00 00 09 90 00 
+MAC AP : EE-64-C9-FA-31-D9
+MAC STA: EC-64-C9-FA-31-D9
+get mac res: 1
+get flash id : 0x0014605e
+manufacturer_id: 0x5e
+device_id: 0x6014
+
+Leaving...
+com closed
+Use time: 3 s
+Download result: PASS
+*************************** END ****************************
+
+*************************** START ****************************
+START TIME: 202501112318
+CONNECT BAUD: 115200
+set state: ESP_DL_SYNC
+serial port opened
+-----------
+baud:115200
+root baud:115200
+-------------
+===============BAUD : 115200===============CALL DEVICE SYNC
+connecting...
+0x3ff00050: d9990000
+0x3ff00054: 0200fa31
+0x3ff00058: f600b000
+0x3ff0005c: 00ec64c9
+check_err_0: 0bcheck_err_1: 00check_err_2: 00check_err_3: 02check_err_4: 0b====================
+EFUSE NORMAL MODE
+====================
+=========================
+CRC IN MODE 1: 
+crc_calc_res: 246
+target crc val: 246
+=========================
+=========================
+CRC IN MODE 1:
+crc_calc_res: 153
+target crc val: 153
+=========================
+==================
+EFUSE LOG:
+======================
+    EFUSE LOG:
+    ---------------
+    REG0:D9990000
+    REG1:0200FA31
+    REG2:f600b000
+    REG3:00EC64C9
+    ----------------
+    ====================
+                                   EFUSE NORMAL MODE
+                                   ====================
+EFUSE CHECK PASS...48bit mac
+-----------------------
+ ec 64 c9 fa 31 d9CUSTOM_ID: 0F 60 00 00 00 09 90 00 
+MAC AP : EE-64-C9-FA-31-D9
+MAC STA: EC-64-C9-FA-31-D9
+get mac res: 1
+get flash id : 0x0014605e
+manufacturer_id: 0x5e
+device_id: 0x6014
+
+Leaving...
+com closed
+Use time: 3 s
+Download result: PASS
+*************************** END ****************************
+
+*************************** START ****************************
+START TIME: 202501112319
+CONNECT BAUD: 115200
+set state: ESP_DL_SYNC
+serial port opened
+-----------
+baud:115200
+root baud:115200
+-------------
+===============BAUD : 115200===============CALL DEVICE SYNC
+connecting...
+0x3ff00050: d9990000
+0x3ff00054: 0200fa31
+0x3ff00058: f600b000
+0x3ff0005c: 00ec64c9
+check_err_0: 0bcheck_err_1: 00check_err_2: 00check_err_3: 02check_err_4: 0b====================
+EFUSE NORMAL MODE
+====================
+=========================
+CRC IN MODE 1: 
+crc_calc_res: 246
+target crc val: 246
+=========================
+=========================
+CRC IN MODE 1:
+crc_calc_res: 153
+target crc val: 153
+=========================
+==================
+EFUSE LOG:
+======================
+    EFUSE LOG:
+    ---------------
+    REG0:D9990000
+    REG1:0200FA31
+    REG2:f600b000
+    REG3:00EC64C9
+    ----------------
+    ====================
+                                   EFUSE NORMAL MODE
+                                   ====================
+EFUSE CHECK PASS...48bit mac
+-----------------------
+ ec 64 c9 fa 31 d9CUSTOM_ID: 0F 60 00 00 00 09 90 00 
+MAC AP : EE-64-C9-FA-31-D9
+MAC STA: EC-64-C9-FA-31-D9
+get mac res: 1
+get flash id : 0x0014605e
+manufacturer_id: 0x5e
+device_id: 0x6014
+
+Leaving...
+com closed
+Use time: 3 s
+Download result: PASS
+*************************** END ****************************
+
+*************************** START ****************************
+START TIME: 202501112321
+CONNECT BAUD: 115200
+set state: ESP_DL_SYNC
+serial port opened
+-----------
+baud:115200
+root baud:115200
+-------------
+===============BAUD : 115200===============CALL DEVICE SYNC
+connecting...
+0x3ff00050: d9990000
+0x3ff00054: 0200fa31
+0x3ff00058: f600b000
+0x3ff0005c: 00ec64c9
+check_err_0: 0bcheck_err_1: 00check_err_2: 00check_err_3: 02check_err_4: 0b====================
+EFUSE NORMAL MODE
+====================
+=========================
+CRC IN MODE 1: 
+crc_calc_res: 246
+target crc val: 246
+=========================
+=========================
+CRC IN MODE 1:
+crc_calc_res: 153
+target crc val: 153
+=========================
+==================
+EFUSE LOG:
+======================
+    EFUSE LOG:
+    ---------------
+    REG0:D9990000
+    REG1:0200FA31
+    REG2:f600b000
+    REG3:00EC64C9
+    ----------------
+    ====================
+                                   EFUSE NORMAL MODE
+                                   ====================
+EFUSE CHECK PASS...48bit mac
+-----------------------
+ ec 64 c9 fa 31 d9CUSTOM_ID: 0F 60 00 00 00 09 90 00 
+MAC AP : EE-64-C9-FA-31-D9
+MAC STA: EC-64-C9-FA-31-D9
+get mac res: 1
+get flash id : 0x0014605e
+manufacturer_id: 0x5e
+device_id: 0x6014
+
+Leaving...
+com closed
+Use time: 3 s
+Download result: PASS
+*************************** END ****************************
+
+*************************** START ****************************
+START TIME: 202501122108
+CONNECT BAUD: 115200
+set state: ESP_DL_SYNC
+serial port opened
+-----------
+baud:115200
+root baud:115200
+-------------
+===============BAUD : 115200===============CALL DEVICE SYNC
+connecting...
+0x3ff00050: d9990000
+0x3ff00054: 0200fa31
+0x3ff00058: f600b000
+0x3ff0005c: 00ec64c9
+check_err_0: 0bcheck_err_1: 00check_err_2: 00check_err_3: 02check_err_4: 0b====================
+EFUSE NORMAL MODE
+====================
+=========================
+CRC IN MODE 1: 
+crc_calc_res: 246
+target crc val: 246
+=========================
+=========================
+CRC IN MODE 1:
+crc_calc_res: 153
+target crc val: 153
+=========================
+==================
+EFUSE LOG:
+======================
+    EFUSE LOG:
+    ---------------
+    REG0:D9990000
+    REG1:0200FA31
+    REG2:f600b000
+    REG3:00EC64C9
+    ----------------
+    ====================
+                                   EFUSE NORMAL MODE
+                                   ====================
+EFUSE CHECK PASS...48bit mac
+-----------------------
+ ec 64 c9 fa 31 d9CUSTOM_ID: 0F 60 00 00 00 09 90 00 
+MAC AP : EE-64-C9-FA-31-D9
+MAC STA: EC-64-C9-FA-31-D9
+get mac res: 1
+get flash id : 0x0014605e
+manufacturer_id: 0x5e
+device_id: 0x6014
+
+Leaving...
+com closed
+Use time: 3 s
+Download result: PASS
+*************************** END ****************************
+
+*************************** START ****************************
+START TIME: 202501122108
+CONNECT BAUD: 115200
+set state: ESP_DL_SYNC
+serial port opened
+-----------
+baud:115200
+root baud:115200
+-------------
+===============BAUD : 115200===============CALL DEVICE SYNC
+connecting...
+0x3ff00050: d9990000
+0x3ff00054: 0200fa31
+0x3ff00058: f600b000
+0x3ff0005c: 00ec64c9
+check_err_0: 0bcheck_err_1: 00check_err_2: 00check_err_3: 02check_err_4: 0b====================
+EFUSE NORMAL MODE
+====================
+=========================
+CRC IN MODE 1: 
+crc_calc_res: 246
+target crc val: 246
+=========================
+=========================
+CRC IN MODE 1:
+crc_calc_res: 153
+target crc val: 153
+=========================
+==================
+EFUSE LOG:
+======================
+    EFUSE LOG:
+    ---------------
+    REG0:D9990000
+    REG1:0200FA31
+    REG2:f600b000
+    REG3:00EC64C9
+    ----------------
+    ====================
+                                   EFUSE NORMAL MODE
+                                   ====================
+EFUSE CHECK PASS...48bit mac
+-----------------------
+ ec 64 c9 fa 31 d9CUSTOM_ID: 0F 60 00 00 00 09 90 00 
+MAC AP : EE-64-C9-FA-31-D9
+MAC STA: EC-64-C9-FA-31-D9
+get mac res: 1
+get flash id : 0x0014605e
+manufacturer_id: 0x5e
+device_id: 0x6014
+
+Leaving...
+com closed
+Use time: 3 s
+Download result: PASS
+*************************** END ****************************
+
+*************************** START ****************************
+START TIME: 202503161608
+CONNECT BAUD: 115200
+set state: ESP_DL_SYNC
+serial port opened
+-----------
+baud:115200
+root baud:115200
+-------------
+===============BAUD : 115200===============CALL DEVICE SYNC
+connecting...
+0x3ff00050: d9990000
+0x3ff00054: 0200fa31
+0x3ff00058: f600b000
+0x3ff0005c: 00ec64c9
+check_err_0: 0bcheck_err_1: 00check_err_2: 00check_err_3: 02check_err_4: 0b====================
+EFUSE NORMAL MODE
+====================
+=========================
+CRC IN MODE 1: 
+crc_calc_res: 246
+target crc val: 246
+=========================
+=========================
+CRC IN MODE 1:
+crc_calc_res: 153
+target crc val: 153
+=========================
+==================
+EFUSE LOG:
+======================
+    EFUSE LOG:
+    ---------------
+    REG0:D9990000
+    REG1:0200FA31
+    REG2:f600b000
+    REG3:00EC64C9
+    ----------------
+    ====================
+                                   EFUSE NORMAL MODE
+                                   ====================
+EFUSE CHECK PASS...48bit mac
+-----------------------
+ ec 64 c9 fa 31 d9CUSTOM_ID: 0F 60 00 00 00 09 90 00 
+MAC AP : EE-64-C9-FA-31-D9
+MAC STA: EC-64-C9-FA-31-D9
+get mac res: 1
+get flash id : 0x0014605e
+manufacturer_id: 0x5e
+device_id: 0x6014
+
+Leaving...
+com closed
+Use time: 3 s
+Download result: PASS
+*************************** END ****************************
+
